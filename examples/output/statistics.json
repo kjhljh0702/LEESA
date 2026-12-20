@@ -1,0 +1,1 @@
+{"approximations": {}, "candidate_flows": 1, "cfg_blocks": 4, "cfg_edges": 3, "cuts": {}, "dynamic_sinks": 2, "dynamic_sources": 1, "enumerated_paths": 2, "function_definitions": 2, "observed_flow_instances": 2, "pruned_contradictions": 0, "states": 13, "static_callsites": 3, "truncated_enumerations": 0}

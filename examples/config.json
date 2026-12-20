@@ -1,0 +1,6 @@
+{
+  "entries": ["_Z7inspecti"],
+  "sources": [{"function":"input","kind":"return_value"}],
+  "sinks": [{"function":"observe","kind":"argument","index":0}],
+  "unknown_calls":"arguments_and_memory"
+}

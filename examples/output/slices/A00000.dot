@@ -1,0 +1,24 @@
+digraph G {
+n0 [label="('_Z7inspecti', '%1', 0)"];
+n1 [label="('_Z7inspecti', '%1', 1)"];
+n2 [label="('_Z7inspecti', '%1', 2)"];
+n3 [label="('_Z7inspecti', '%6', 0)"];
+n4 [label="('_Z7inspecti', '%6', 1)"];
+n6 [label="('_Z7inspecti', '%4', 0)"];
+n7 [label="('twice', '%1', 0)"];
+n8 [label="('twice', '%1', 1)"];
+n10 [label="('_Z7inspecti', '%6', 0)"];
+n11 [label="('_Z7inspecti', '%6', 1)"];
+n0 -> n3 [label="DATA_DEPENDENCY"];
+n0 -> n7 [label="DATA_DEPENDENCY"];
+n0 -> n7 [label="PARAMETER_BINDING"];
+n1 -> n2 [label="DATA_DEPENDENCY"];
+n2 -> n6 [label="CONTROL_DEPENDENCY"];
+n3 -> n4 [label="DATA_DEPENDENCY"];
+n6 -> n7 [label="CALL_CONTEXT"];
+n6 -> n8 [label="CALL_CONTEXT"];
+n7 -> n8 [label="DATA_DEPENDENCY"];
+n8 -> n10 [label="DATA_DEPENDENCY"];
+n8 -> n10 [label="RETURN_VALUE"];
+n10 -> n11 [label="DATA_DEPENDENCY"];
+}

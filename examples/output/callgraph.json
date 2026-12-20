@@ -1,0 +1,1 @@
+{"executed_bindings": [{"actual": "%2", "call": 6, "formal": "%0", "index": 0, "producers": [0], "target": "twice"}], "sites": [{"operand": "@input", "site": ["_Z7inspecti", "%1", 0], "target": "input"}, {"operand": "@twice", "site": ["_Z7inspecti", "%4", 0], "target": "twice"}, {"operand": "@observe", "site": ["_Z7inspecti", "%6", 1], "target": "observe"}]}
